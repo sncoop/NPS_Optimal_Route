@@ -3,8 +3,11 @@ Create an optimal route to all the national parks in the lower 48 states of the 
 
 ## Inputs: 
 Download data from: https://data-usdot.opendata.arcgis.com/datasets/usdot::national-parks/about
+
 Workspace: Where inputs and outputs will be stored, a path to a folder that ArcGIS can read/write to (where downloaded data is stored) (make sure to flip '/')
+
 Username: For author credits
+
 Home: For the route start and end location. Example for OSU Campus is "44.564, -123.279"
 
 ## Workflow:
@@ -20,5 +23,7 @@ Home: For the route start and end location. Example for OSU Campus is "44.564, -
 
 ## Outputs:
 Route Layer (Layer with details on how all the parks, and home location, are optimally routed)
+
 Map Layout (Map Frame, Title, Author, Credits, Date, Orientation, Legend)
+
 Table of step by step directions
